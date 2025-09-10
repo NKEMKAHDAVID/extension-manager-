@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="styles.css">
+        <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
+        <title>Project 1</title>
+    </head>
+    <body>
+    
+        <header>
+            <img class="logo"  src="images/logo.svg">  
+             <button id="moon" class="moon"><img class="moon-img"  src="images/icon-sun.svg"></button>
+        </header>
+         <div class="extension-list">
+            <p id="ex">Extensions List</p>
+            <div class="activity-btn">
+                <button class="active-btn">All</button>
+                <button class="active-btn">Active</button>
+                <button class="active-btn">Inactive</button>
+            </div>
+         </div>
+    <div class="extension-grid">
+             
+        <div class="extension"  data-active="false">
+            <div class="card-info">
+                <img src="images/logo-devlens.svg" >
+               <div class="desc">
+                 <p class="title">DevLens</p>
+                 <p>Quickly inspect page layouts and visualize element boundaries.</p>
+               </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+               <label class="switch">
+                <input type="checkbox" class="toggle-switch" >  
+                <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+        <div class="extension" data-active="false">
+            <div class="card-info">
+                <img src="images/logo-style-spy.svg" >
+            <div class="desc">
+                <p class="title">StyleSpy</p>
+                <p>Instantly analyze and copy CSS from any webpage element.</p>
+            </div>
+            </div>
+            <div class="card-actions">
+                    <button class="remove-btn">Remove</button>
+                   <label class="switch">
+                    <input type="checkbox" class="toggle-switch">
+                    <span class="slider"></span>
+                    </label>
+            </div>
+        </div>
+        <div class="extension" data-active="false">
+            <div class="card-info">
+                <img src="images/logo-speed-boost.svg" >
+                <div class="desc">
+                    <p class="title">SpeedBoost</p>
+                    <p>Optimizes browser resource usage to accelerate page loading.</p>
+                </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                <input type="checkbox" class="toggle-switch">
+                <span class="slider"></span>
+                </label>
+            </div>
+         </div>
+        <div class="extension" data-active="false">
+            <div class="card-info">
+                <img src="images/logo-json-wizard.svg" >
+                <div class="desc">
+                <p class="title">JSONWizard</p>
+                <p>Formats, validates, and prettifies JSON responses in-browser.</p>
+               </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                <input type="checkbox" class="toggle-switch">
+                <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+        <div class="extension" data-active="false">
+            <div class="card-info">
+                 <img src="images/logo-tab-master-pro.svg" >
+            <div class="desc">
+                <p class="title">TabMaster Pro</p>
+                <p>Organizes browser tabs into groups and sessions.</p>
+            </div>
+            </div>
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                <input type="checkbox" class="toggle-switch">
+                <span class="slider"></span>
+                </label>
+            </div>
+        </div>
+         <div class="extension" data-active="false">
+             <div class="card-info">
+                <img src="images/logo-viewport-buddy.svg" >
+                <div class="desc">
+                    <p class="title">ViewportBuddy</p>
+                    <p>Simulates various screen resolutions directly within the browser.</p>
+                </div>
+            </div>                   
+            <div class="card-actions">
+                <button class="remove-btn">Remove</button>
+                <label class="switch">
+                <input type="checkbox" class="toggle-switch">
+                <span class="slider"></span>
+                </label>
+            </div>
+        </div>                 
+        <div class="extension" data-active="false">
+            <div class="card-info">
+                            <img src="images/logo-markup-notes.svg" >
+                           <div class="desc">
+                             <p class="title">Markup Notes</p>
+                             <p>Enables annotation and notes directly onto webpages for collaborative debugging.</p>
+                           </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="remove-btn">Remove</button>
+                           <label class="switch">
+                            <input type="checkbox" class="toggle-switch">
+                            <span class="slider"></span>
+                            </label>
+                        </div>
+                     </div>
+
+                 
+                     <div class="extension" data-active="false">
+                        <div class="card-info">
+                            <img src="images/logo-grid-guides.svg" >
+                           <div class="desc">
+                             <p class="title">GridGuides</p>
+                             <p>Visualize and edit grid layouts directly within the browser.</p>
+                           </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="remove-btn">Remove</button>
+                           <label class="switch">
+                            <input type="checkbox" class="toggle-switch">
+                            <span class="slider"></span>
+                            </label>
+                        </div>
+                     </div>
+                    
+                    <div class="extension" data-active="false">
+                        <div class="card-info">
+                            <img src="images/logo-palette-picker.svg" >
+                           <div class="desc">
+                             <p class="title">Pallete Picker</p>
+                             <p>Instantly extracts color palettes from any webpage.</p>
+                           </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="remove-btn">Remove</button>
+                           <label class="switch">
+                            <input type="checkbox" class="toggle-switch">
+                            <span class="slider"></span>
+                            </label>
+                        </div>
+                     </div>
+                     
+                    <div class="extension" data-active="false">
+                        <div class="card-info">
+                            <img src="images/logo-link-checker.svg" >
+                           <div class="desc">
+                             <p class="title">Link Checker</p>
+                             <p>Scans and highlights broken links on any page.</p>
+                           </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="remove-btn">Remove</button>
+                           <label class="switch">
+                            <input type="checkbox" class="toggle-switch">
+                            <span class="slider"></span>
+                            </label>
+                        </div>
+                     </div>
+                    <div class="extension" data-active="false">
+                        <div class="card-info">
+                            <img src="images/logo-dom-snapshot.svg" >
+                           <div class="desc">
+                             <p class="title">DOM snapshot</p>
+                             <p>Capture and export DOM structures quickly.</p>
+                           </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="remove-btn">Remove</button>
+                           <label class="switch">
+                            <input type="checkbox" class="toggle-switch">
+                            <span class="slider"></span>
+                            </label>
+                        </div>
+                     </div>
+            <div class="extension" data-active="false">
+                        <div class="card-info">
+                            <img src="images/logo-console-plus.svg" >
+                           <div class="desc">
+                             <p class="title">ConsolePlus</p>
+                             <p>Enhanced developer console with advanced filtering and logging.</p>
+                           </div>
+                        </div>
+                        <div class="card-actions">
+                            <button class="remove-btn">Remove</button>
+                           <label class="switch">
+                            <input type="checkbox" class="toggle-switch">
+                            <span class="slider"></span>
+                            </label>
+                       </div>
+              </div>
+    </div>
+     
+    <script src="index.js"></script>
+    </body>
+</html>
